@@ -1,0 +1,16 @@
+{
+  "name": "StatNova — Statistical & Data Science Portfolio",
+  "short_name": "StatNova",
+  "description": "Turning Data Into Meaningful Insights — Personal portfolio for a Statistical Analyst, Data Analyst, and Data Science & Machine Learning enthusiast.",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#080E1C",
+  "theme_color": "#3B82F6",
+  "icons": [
+    {
+      "src": "assets/icons/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}

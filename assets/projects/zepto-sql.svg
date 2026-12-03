@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="360" viewBox="0 0 640 360" fill="none">
+  <rect width="640" height="360" fill="#0F172A" />
+  <rect x="40" y="40" width="560" height="280" rx="16" fill="#14213A" stroke="rgba(59,130,246,0.35)" />
+  <ellipse cx="180" cy="128" rx="76" ry="24" fill="#1E3A8A" stroke="#38BDF8" stroke-width="2.5" />
+  <path d="M104 128V232C104 245.255 138.026 256 180 256C221.974 256 256 245.255 256 232V128" stroke="#38BDF8" stroke-width="2.5" />
+  <path d="M104 180C104 193.255 138.026 204 180 204C221.974 204 256 193.255 256 180" stroke="#3B82F6" stroke-width="2" />
+  <text x="310" y="158" fill="#F8FAFC" font-family="Inter, Arial, sans-serif" font-size="20" font-weight="700">PostgreSQL Analytics</text>
+  <text x="310" y="188" fill="#A7B4C8" font-family="Inter, Arial, sans-serif" font-size="14">Inventory, Pricing &amp; Joins</text>
+</svg>

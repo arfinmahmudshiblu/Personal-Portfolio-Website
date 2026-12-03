@@ -1,0 +1,131 @@
+/* ==========================================================================
+   StatNova Portfolio — Responsive Breakpoints
+   Supports: 1440px+, 1200px, 1024px, 768px, 375px–480px
+   ========================================================================== */
+
+@media (max-width: 1200px) {
+  .container {
+    max-width: 1040px;
+  }
+  .projects-grid,
+  .cards-grid,
+  .skills-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+  .interests-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 1024px) {
+  .nav-menu {
+    position: fixed;
+    top: var(--nav-height);
+    left: 0;
+    right: 0;
+    background: var(--bg-secondary);
+    border-bottom: 1px solid var(--border-color);
+    padding: 1.25rem;
+    transform: translateY(-120%);
+    opacity: 0;
+    pointer-events: none;
+    transition: transform var(--transition), opacity var(--transition);
+    z-index: 999;
+  }
+
+  .nav-menu.open {
+    transform: translateY(0);
+    opacity: 1;
+    pointer-events: auto;
+  }
+
+  .nav-list {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .nav-link {
+    display: block;
+    padding: 0.7rem 1rem;
+  }
+
+  .hamburger {
+    display: inline-flex;
+  }
+
+  .hero-grid,
+  .about-grid,
+  .contact-grid,
+  .viz-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .hero-visual {
+    order: -1;
+  }
+
+  .profile-frame {
+    width: 270px;
+  }
+}
+
+@media (max-width: 768px) {
+  .section {
+    padding: 4rem 0;
+  }
+
+  .highlights-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .projects-grid,
+  .cards-grid,
+  .skills-grid,
+  .interests-grid,
+  .about-pillars {
+    grid-template-columns: 1fr;
+  }
+
+  .nav-resume-btn span {
+    display: none;
+  }
+
+  .floating-badge {
+    display: none;
+  }
+}
+
+@media (max-width: 480px) {
+  .container {
+    padding: 0 1rem;
+  }
+
+  .hero-ctas {
+    flex-direction: column;
+  }
+
+  .hero-ctas .btn {
+    width: 100%;
+  }
+
+  .highlights-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .timeline {
+    padding-left: 1.5rem;
+  }
+
+  .timeline-item::before {
+    left: -1.5rem;
+  }
+
+  .chart-wrap {
+    height: 230px;
+  }
+
+  .modal-header,
+  .modal-body {
+    padding: 1.15rem;
+  }
+}
