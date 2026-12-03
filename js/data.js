@@ -32,7 +32,7 @@ window.PORTFOLIO_DATA = {
       "I am passionate about Data Science, Data Analytics, and Research. I enjoy exploring datasets, applying statistical techniques and machine learning algorithms, and transforming raw information into meaningful insights that support evidence-based decision-making and build precise predictive models.",
     location: "Uttara, Dhaka-1230, Bangladesh",
     email: "arfinmahmudshiblu687@gmail.com",
-    profileImage: "assets/images/IMG_20250723_142536.jpg",
+    profileImage: "assets/images/IMG-20240308-WA0003.jpg",
     profileAlt: "Arfin Mahmud Shiblu — Statistical Data Analyst and Data Scientist",
     resumePath: "assets/cv/resume.pdf",
     resumeSummary:
