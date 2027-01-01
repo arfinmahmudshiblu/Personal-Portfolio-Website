@@ -48,7 +48,7 @@ window.PORTFOLIO_DATA = {
 
   highlights: [
     { value: "Statistics", label: "Academic Foundation" },
-    { value: "3", label: "Featured Case Studies" },
+    { value: "6", label: "Featured Case Studies" },
     { value: "6", label: "Core Skill Domains" },
     { value: "Open", label: "To Analytics & Research Roles" }
   ],
@@ -195,7 +195,7 @@ window.PORTFOLIO_DATA = {
         "Outlier Detection",
         "Hypothesis Testing"
       ],
-      githubUrl: "https://github.com/your-username/student-performance-statistical-analysis",
+      githubUrl: "",
       demoUrl: "",
       caseStudy: {
         context: "Educational assessment datasets help quantify how study habits, preparation, and demographic factors relate to exam scores.",
@@ -238,7 +238,7 @@ window.PORTFOLIO_DATA = {
         "Availability Analysis",
         "SQL Joins & Grouping"
       ],
-      githubUrl: "https://github.com/your-username/zepto-ecommerce-sql-analysis",
+      githubUrl: "",
       demoUrl: "",
       caseStudy: {
         context: "Quick-commerce platforms rely on accurate SKU inventory tracking, discount pricing strategies, and stock availability monitoring.",
@@ -275,7 +275,7 @@ window.PORTFOLIO_DATA = {
         "Comparative Statistics",
         "Data Visualization"
       ],
-      githubUrl: "https://github.com/your-username/titanic-eda",
+      githubUrl: "",
       demoUrl: "",
       caseStudy: {
         context: "The Titanic passenger manifest is a foundational dataset for practicing missing-data diagnostics, feature engineering, and survival comparison.",
@@ -298,7 +298,7 @@ window.PORTFOLIO_DATA = {
         results: "Clear visual and tabular breakdown of passenger survival disparities across socio-economic and demographic segments.",
         limitations: "Missing age and cabin records introduce uncertainty if imputed naively.",
         conclusion: "Demonstrates disciplined EDA, missing-value reasoning, and clear visual storytelling.",
-        reproducibility: "Python 3.x, pandas, matplotlib, seaborn in Jupyter Notebook."
+        reproducibility: "Python 3.x, pandas, matplotlib, seaborn in Jupyter Notebook."       }     },     {       id: "wine-quality-prediction",       title: "End-to-End Wine Quality Prediction",       category: "Machine Learning",       datasetProvenance: "Wine Quality Dataset (11 Physicochemical Features)",       thumbnail: "assets/projects/student-performance.svg",       shortDescription: "End-to-end wine quality prediction with FastAPI, Docker and Render deployment, served through a live web application.",       tools: ["Python", "Scikit-learn", "FastAPI", "Docker", "MongoDB", "Render"],       methods: ["Regression Modeling", "ML Pipeline", "Model Deployment", "REST API"],       githubUrl: "https://github.com/arfinmahmudshiblu/End-to-End-Wine-Quality-Prediction",       demoUrl: "https://end-to-end-wine-quality-prediction-sk9f.onrender.com",       caseStudy: {         context: "Predicting wine quality from physicochemical measurements as a deployed machine learning service.",         problemStatement: "Build a complete pipeline from data ingestion and model training to a live prediction API.",         objectives: ["Train a regression model on 11 physicochemical features.", "Serve predictions through a FastAPI application.", "Deploy the containerised app on Render."],         datasetInfo: "Wine quality records with 11 physicochemical input features and a quality score target.",         cleaning: "Validated feature ranges and handled missing or invalid values in the ingestion pipeline.",         eda: "Explored feature distributions and relationships with the quality target.",         statisticalMethodology: null,         results: "Live deployed application accepting feature inputs and returning a predicted wine quality score.",         limitations: "Predictions are limited to the feature ranges represented in the training data.",         conclusion: "Demonstrates end-to-end ML engineering from training pipeline to deployed API.",         reproducibility: "Python, scikit-learn, FastAPI and Docker; see the GitHub repository for setup and deployment steps."       }     },     {       id: "house-price-prediction",       title: "End-to-End House Price Prediction",       category: "Machine Learning",       datasetProvenance: "House Price Dataset",       thumbnail: "assets/projects/zepto-sql.svg",       shortDescription: "End-to-end house price prediction with XGBoost, Flask and SHAP explanations, deployed live on Render.",       tools: ["Python", "XGBoost", "Flask", "SHAP", "Docker", "Render"],       methods: ["Gradient Boosting", "Feature Engineering", "Model Explainability", "Model Deployment"],       githubUrl: "https://github.com/arfinmahmudshiblu/End-to-End-House-Price-Prediction",       demoUrl: "https://end-to-end-house-price-prediction-2ax9.onrender.com",       caseStudy: {         context: "Estimating house prices from property features with interpretable model outputs.",         problemStatement: "Build and deploy a regression model that predicts house prices and explains its predictions.",         objectives: ["Train an XGBoost regression model.", "Explain predictions with SHAP values.", "Deploy a Flask web application on Render."],         datasetInfo: "Tabular house price records with property attributes and sale price target.",         cleaning: "Handled missing values, encoded categorical features and prepared numeric inputs for modelling.",         eda: "Examined price distribution and relationships between property features and price.",         statisticalMethodology: null,         results: "Live deployed application returning a predicted house price with SHAP-based explanation.",         limitations: "Estimates reflect patterns in the training market and may not generalise to other regions or periods.",         conclusion: "Combines predictive modelling, explainability and deployment in one end-to-end project.",         reproducibility: "Python, XGBoost, Flask and SHAP; see the GitHub repository for setup and deployment steps."       }     },     {       id: "titanic-survival-prediction",       title: "End-to-End Titanic Survival Prediction",       category: "Machine Learning",       datasetProvenance: "Classic Public Dataset (Kaggle / Seaborn)",       thumbnail: "assets/projects/titanic-eda.svg",       shortDescription: "End-to-end Titanic survival prediction with a modular ML pipeline, Flask app and Docker deployment on Render. Test accuracy 83.8%.",       tools: ["Python", "Scikit-learn", "Flask", "Docker", "Render"],       methods: ["Classification Modeling", "ML Pipeline", "Feature Engineering", "Model Deployment"],       githubUrl: "https://github.com/arfinmahmudshiblu/End-to-End-Titanic_Dataset_Project",       demoUrl: "https://end-to-end-titanic-dataset-project.onrender.com",       caseStudy: {         context: "Predicting passenger survival from Titanic manifest features as a deployed classification service.",         problemStatement: "Build a modular machine learning pipeline and serve survival predictions through a web application.",         objectives: ["Engineer features from passenger attributes.", "Train and evaluate a classification model (83.8% test accuracy).", "Deploy a Flask application with Docker on Render."],         datasetInfo: "Titanic passenger dataset with survival indicator, class, sex, age, family size, fare and embarkation port.",         cleaning: "Imputed missing values and encoded categorical passenger attributes in the pipeline.",         eda: "Analysed survival patterns across passenger class, sex and age groups.",         statisticalMethodology: null,         results: "83.8% test accuracy, with a live deployed application returning survival predictions.",         limitations: "Historical dataset with missing age and cabin records; not representative of modern contexts.",         conclusion: "Shows a complete classification workflow from EDA to a deployed prediction app.",         reproducibility: "Python, scikit-learn, Flask and Docker; see the GitHub repository for setup and deployment steps."
       }
     }
   ],
@@ -329,26 +329,26 @@ window.PORTFOLIO_DATA = {
    * (cached in sessionStorage). Leave empty "" to display `featuredRepos` only.
    */
   github: {
-    username: "",
-    profileUrl: "https://github.com/your-username",
+    username: "arfinmahmudshiblu",
+    profileUrl: "https://github.com/arfinmahmudshiblu",
     featuredRepos: [
       {
-        name: "student-performance-statistical-analysis",
-        description: "Statistical workflow for score distribution, outlier detection, and hypothesis testing in Python.",
-        language: "Python",
-        url: "https://github.com/your-username/student-performance-statistical-analysis"
-      },
-      {
-        name: "zepto-ecommerce-sql-analysis",
-        description: "PostgreSQL queries for inventory auditing, pricing structure, and category insights.",
-        language: "SQL",
-        url: "https://github.com/your-username/zepto-ecommerce-sql-analysis"
-      },
-      {
-        name: "titanic-eda",
-        description: "Exploratory data analysis, missing-value diagnostics, and survival visualizations.",
+        name: "End-to-End-Wine-Quality-Prediction",
+        description: "End-to-End Wine Quality Prediction with FastAPI, Docker and Render Deployment",
         language: "Jupyter Notebook",
-        url: "https://github.com/your-username/titanic-eda"
+        url: "https://github.com/arfinmahmudshiblu/End-to-End-Wine-Quality-Prediction"
+      },
+      {
+        name: "End-to-End-House-Price-Prediction",
+        description: "End-to-end house price prediction with XGBoost, Flask and SHAP explanations",
+        language: "Jupyter Notebook",
+        url: "https://github.com/arfinmahmudshiblu/End-to-End-House-Price-Prediction"
+      },
+      {
+        name: "End-to-End-Titanic_Dataset_Project",
+        description: "End-to-end Titanic survival prediction with modular ML pipeline, Flask app and Docker deployment on Render. Test accuracy 83.8%.",
+        language: "Jupyter Notebook",
+        url: "https://github.com/arfinmahmudshiblu/End-to-End-Titanic_Dataset_Project"       },       {         name: "End-to-End-Flower-Classification-Using-Yolov8",         description: "End-to-end flower classification (daisy vs dandelion) with YOLOv8, modular Python project with Kaggle notebook.",         language: "Python",         url: "https://github.com/arfinmahmudshiblu/End-to-End-Flower-Classification-Using-Yolov8"       },       {         name: "Fine_tune_LLM_using_QLoRA",         description: "End-to-end LLM fine-tuning with QLoRA (TinyLlama + OpenAssistant Guanaco), modular Python project with Kaggle notebook.",         language: "Jupyter Notebook",         url: "https://github.com/arfinmahmudshiblu/Fine_tune_LLM_using_QLoRA"
       }
     ]
   },
