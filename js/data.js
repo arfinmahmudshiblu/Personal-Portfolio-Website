@@ -40,9 +40,9 @@ window.PORTFOLIO_DATA = {
   },
 
   socials: [
-    { label: "LinkedIn", url: "https://www.linkedin.com/in/arfin-mahmud-3780ab254", icon: "linkedin" },
+    { label: "LinkedIn", url: "https://www.linkedin.com/in/arfin-mahmud-data/", icon: "linkedin" },
     { label: "GitHub", url: "https://github.com/arfinmahmudshiblu", icon: "github" },
-    { label: "Kaggle", url: "https://www.kaggle.com/arfinmahmudshiblu", icon: "award" },
+    { label: "Kaggle", url: "https://www.kaggle.com/arfin1403", icon: "award" },
     { label: "Email", url: "mailto:arfinmahmudshiblu687@gmail.com", icon: "mail" }
   ],
 
@@ -355,57 +355,7 @@ window.PORTFOLIO_DATA = {
    * BLOG & KNOWLEDGE SHARING
    * Expandable list of technical notes & articles.
    */
-  blogPosts: [
-    {
-      id: "hypothesis-testing-checklist",
-      title: "A Practical Checklist Before Interpreting P-Values",
-      category: "Statistics",
-      date: "Editable Template",
-      readingTime: "4 min read",
-      tags: ["Hypothesis Testing", "Inference", "Assumptions"],
-      excerpt: "Why checking sample size, test assumptions, confidence intervals, and effect sizes matters just as much as p < 0.05.",
-      content: [
-        "A p-value alone tells you how compatible your sample data are with a null hypothesis model—not the practical importance of an effect.",
-        "Before drawing conclusions, verify: (1) independence of observations, (2) distributional or variance assumptions, (3) confidence intervals for uncertainty bounds, and (4) standardized effect sizes.",
-        "Replace this template note with your own statistical write-ups in js/data.js."
-      ]
-    },
-    {
-      id: "eda-workflow-guide",
-      title: "Structured Exploratory Data Analysis (EDA) Workflow",
-      category: "Data Analysis",
-      date: "Editable Template",
-      readingTime: "5 min read",
-      tags: ["EDA", "Python", "Data Cleaning"],
-      excerpt: "A repeatable sequence for auditing data types, missingness patterns, distributions, and bivariate relationships.",
-      content: [
-        "Effective EDA starts before plotting: inspect schema, units, duplicate keys, and missing-value mechanisms (MCAR, MAR, MNAR).",
-        "Move systematically from univariate summaries (mean, median, IQR, skewness) to bivariate relationships (scatter plots, correlation matrices, group comparisons).",
-        "Document every cleaning decision so your analysis remains reproducible."
-      ]
-    },
-    {
-      id: "sql-aggregation-patterns",
-      title: "Essential SQL Patterns for Inventory & Pricing Analytics",
-      category: "SQL",
-      date: "Editable Template",
-      readingTime: "4 min read",
-      tags: ["SQL", "PostgreSQL", "Analytics"],
-      excerpt: "Using CTEs, CASE expressions, and grouped aggregations to audit product catalogs and pricing tiers.",
-      content: [
-        "Relational databases are often the first stop in real-world analytics. Clean Common Table Expressions (CTEs) keep multi-step transformations readable.",
-        "Always validate denominator counts when calculating discount percentages or out-of-stock rates across categories.",
-        "Edit or add new articles anytime inside js/data.js."
-      ]
-    }
-  ],
-
-  /**
-   * CONTACT FORM CONFIGURATION
-   * Provider options: "formspree" | "netlify"
-   * For Formspree, paste your form endpoint URL (e.g., "https://formspree.io/f/xxxxxxx").
-   */
-  contact: {
+  blogPosts: [],   contact: {
     provider: "formspree",
     formspreeEndpoint: ""
   }
